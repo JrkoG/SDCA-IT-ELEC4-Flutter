@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'screens/home_screen.dart';
+import 'screens/register_screen.dart';
 
 void main () {
   runApp (App());
@@ -11,7 +12,7 @@ class App extends StatelessWidget {
 
 
     return MaterialApp (
-      home: HomeScreen(),
+      home: RegisterScreen(),
       theme: ThemeData (
         appBarTheme: AppBarTheme(
           backgroundColor: Colors.red,
